@@ -1,4 +1,4 @@
-#Point Cloud Segmentation
+Point Cloud Segmentation
 ===============================================
 
 This wiki is used to capture our work on the MSCV Capstone project on 3D point cloud segmentation.
@@ -17,7 +17,7 @@ People Involved
 
 
 ## Literature survey
-<insert links to page containing paper summaries>
+< insert links to page containing paper summaries >
 
 ## Tutorials
 <insert links to page containing various tutorials written as part of the work>
