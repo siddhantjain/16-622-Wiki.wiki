@@ -2,4 +2,4 @@ A list of tutorials/notes written as a part of the project. This is basically to
 
 ## Theory
 1. [Conditional Random Fields](https://github.com/siddhantjain/16-622-Wiki/wiki/Conditional-Random-Fields)
-2. [3D convolution] (https://github.com/siddhantjain/16-622-Wiki/wiki/3D-Convolution)
+2. [3D convolution](https://github.com/siddhantjain/16-622-Wiki/wiki/3D-Convolution)
