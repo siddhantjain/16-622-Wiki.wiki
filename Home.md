@@ -16,9 +16,8 @@ People Involved
 | Prof. Michael Kaess   |
 
 
-## Literature survey
-< insert links to page containing paper summaries >
-
+## [Literature survey](https://github.com/siddhantjain/16-622-Wiki/wiki/Literature-Survey)
+A collection of important papers and notes on those papers that we read during the course of the project.
 ## Tutorials
 < insert links to page containing various tutorials written as part of the work >
 
