@@ -1,0 +1,4 @@
+A list of tutorials/notes written as a part of the project. This is basically to help anyone who is new to the project to pick up the project as they go along with it and also to archive what we learn during the project.
+
+## Theory
+1. [Conditional Random Fields](https://github.com/siddhantjain/16-622-Wiki/wiki/Conditional-Random-Fields)
