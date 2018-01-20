@@ -1,5 +1,4 @@
 This page archives all the papers we have read so far. To add a new entry, write down the name of the paper and link it to the page you created for that paper. 
 
-
-[SEGCloud: Semantic Segmentation of 3D Point Clouds] (https://github.com/siddhantjain/16-622-Wiki/wiki/SEGCloud:-Semantic-Segmentation-of-3D-point-clouds)
+[SEGCloud: Semantic Segmentation of 3D point clouds](https://github.com/siddhantjain/16-622-Wiki/wiki/SEGCloud:-Semantic-Segmentation-of-3D-point-clouds)
  
