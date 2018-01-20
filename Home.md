@@ -20,13 +20,13 @@ People Involved
 < insert links to page containing paper summaries >
 
 ## Tutorials
-<insert links to page containing various tutorials written as part of the work>
+< insert links to page containing various tutorials written as part of the work >
 
 ## Presentations
-<insert links to page containing all the presentations that are done>
+< insert links to page containing all the presentations that are done >
 
 ## software
-<insert links to page containing all the software/scripts/tools etc. that are created as a part of the project>
+< insert links to page containing all the software/scripts/tools etc. that are created as a part of the project >
 
 ## Progress tracker
-<insert link to a page where we can track bi-weekly progress>
+< insert link to a page where we can track bi-weekly progress >
