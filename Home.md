@@ -18,8 +18,9 @@ People Involved
 
 ## [Literature survey](https://github.com/siddhantjain/16-622-Wiki/wiki/Literature-Survey)
 A collection of important papers and notes on those papers that we read during the course of the project.
-## Tutorials
-< insert links to page containing various tutorials written as part of the work >
+
+## [Tutorials](https://github.com/siddhantjain/16-622-Wiki/wiki/Tutorials)
+A list of tutorials written to understand/teach various concepts, tools, mathematics etc. that we picked up as a part of the project.
 
 ## Presentations
 < insert links to page containing all the presentations that are done >
