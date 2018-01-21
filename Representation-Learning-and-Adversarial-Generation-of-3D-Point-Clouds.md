@@ -13,3 +13,7 @@ For adversarial networks, the GANs are trained on each object category of ShapeN
 
 Through experimentation, the hypothesis that training a GAN in a smaller latent space is more stable is validated. 
 
+### Appendix A
+Earth Mover's Distance
+Minimum Matching Distance
+Jenson Shannon Divergence
