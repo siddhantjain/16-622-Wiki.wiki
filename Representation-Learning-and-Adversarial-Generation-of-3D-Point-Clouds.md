@@ -12,8 +12,24 @@ The latent representation that is generated using AE is evaluated by applying th
 For adversarial networks, the GANs are trained on each object category of ShapeNet. Evaluation of GANs is a subjective task which is tackled using inception score (Appendix A). Thus a classification network like PointNet is used to determine effectiveness of GANs in generating synthetic point clouds. Minimum Matching Distance (MMD) and Jenson Shannon Divergence (JSD) (Appendix A) scores indicate that lGAN is less prone to mode collapse.
 
 Through experimentation, the hypothesis that training a GAN in a smaller latent space is more stable is validated. 
-
 ### Appendix A
-Earth Mover's Distance
-Minimum Matching Distance
-Jenson Shannon Divergence
+**Earth Mover's Distance**
+
+More commonly known as the _1st order Wasserstein Distance_, EMD measures the distance over two probability distributions over a particular region. Intuitively, this can be viewed as the solution to transportation problem. Let us assume that we have a group of suppliers and consumers with given capacities. The cost of supplier-consumer pair for each capacity is also given. EMD is the solution to finding the optimal transportation strategy such that all consumer orders are satisfied. Further reading on the mathematical intuition is available [here](http://web.stanford.edu/~diamanti/data/2017-latentGANs_ICMLW.pdf).
+
+
+**Inception Score**
+
+Inception score is used to measure the generator performance and is proven to correlate well with how a human would evaluate the realism of synthetic images. The output is the generator network is passed through an inception model (in the context of point cloud data, PointNet can be used for classifying point data) to get the class probability distribution using which the inception score is computed. The intuition is to use a classifier network to quantitatively determine the effectiveness of GANs in generating synthetic data. Further reading is available [here.](https://arxiv.org/pdf/1708.01729.pdf) 
+
+**Jenson Shannon Divergence**
+
+Similar to  Kullback–Leibler divergence, this is a measure of similarity of two probability distributions. Note that KL divergence is not symmetric and JS divergence is symmetric and smoothened out version of the same.
+
+JSD(P || Q) = 0.5 * D(P || M) + 0.5 * D(Q || M) where M = 0.5 * (P + Q) and D(P || Q) is the KL divergence of P and Q.
+### References
+It is highly recommended to go through the tutorial on GANs by Ian Goodfellow. It's over 50 pages long but definitely worth the read or alternately watch the recorded tutorial (link posted in the paper) that is over two hours long.
+
+[NIPS 2016 Tutorial: Generative Adversarial Networks](https://arxiv.org/pdf/1701.00160.pdf) 
+
+[Original Paper](http://web.stanford.edu/~diamanti/data/2017-latentGANs_ICMLW.pdf)
