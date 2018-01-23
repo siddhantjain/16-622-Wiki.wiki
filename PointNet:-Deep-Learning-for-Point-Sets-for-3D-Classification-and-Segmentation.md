@@ -1,4 +1,5 @@
 [Paper](https://arxiv.org/pdf/1612.00593.pdf) and [Code](https://github.com/charlesq34/pointnet) are available here.
+
 PointNet proposes an architecture that consumes raw point cloud data directly without the need for transforming into 3D voxel grids. 
 ## PointNet Architecture
 To deal with unordered input set, the paper proposes the use of a single symmetric function, max pooling. The intuition behind using max pooling is that it can take n input points in any order and returns an output that is invariant to the input order. This can also be viewed as the network learning to summarize an input point cloud by a sparse set of key points (which could roughly correspond to the skeleton of the objects on visualization).
