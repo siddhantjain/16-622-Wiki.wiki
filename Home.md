@@ -10,7 +10,7 @@ People Involved
 | Siddhant Jain      |
 | Sowmya Munukutla      |
 | Ziyan Wang |
-
+| Ankita Kalra |
 | Advisors        | 
 | ------------- |
 | Prof. David Held      |
