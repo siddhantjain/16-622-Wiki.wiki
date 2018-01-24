@@ -9,6 +9,7 @@ People Involved
 | ------------- |
 | Siddhant Jain      |
 | Sowmya Munukutla      |
+| Ziyan Wang |
 
 | Advisors        | 
 | ------------- |
