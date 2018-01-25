@@ -10,3 +10,12 @@ This page archives all the papers we have read so far. To add a new entry, write
 [Representation Learning and Adversarial Generation of 3D Point Clouds](https://github.com/siddhantjain/16-622-Wiki/wiki/Representation-Learning-and-Adversarial-Generation-of-3D-Point-Clouds)
 
 ### Point Cloud Classification
+
+### Dataset
+A compilation of various datasets which we have found so far
+
+1. http://semantic3d.net/
+2. https://www.shapenet.org/
+3. https://niessner.github.io/Matterport/
+4. http://buildingparser.stanford.edu/dataset.html
+5. http://www.pointclouds.org/news/2013/01/07/point-cloud-data-sets/
