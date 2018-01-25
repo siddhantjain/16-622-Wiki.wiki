@@ -11,7 +11,7 @@ This page archives all the papers we have read so far. To add a new entry, write
 
 ### Point Cloud Classification
 
-### Dataset
+### Datasets
 A compilation of various datasets which we have found so far
 
 1. http://semantic3d.net/
