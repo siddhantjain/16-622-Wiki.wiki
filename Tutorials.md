@@ -9,3 +9,4 @@ A list of tutorials/notes written as a part of the project. This is basically to
 1. [Curvature estimation for point clouds](https://github.com/siddhantjain/16-622-Wiki/wiki/Curvature-estimation-of-surfaces-in-Point-Clouds)
 ### Geometric Segmentation
 1. [Region Growing Segmentation](https://github.com/siddhantjain/16-622-Wiki/wiki/Region-Growing-Segmentation)
+2. [Min Cut Segmentation](https://github.com/siddhantjain/16-622-Wiki/wiki/Min-Cut-based-segmentation)
