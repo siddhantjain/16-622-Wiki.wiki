@@ -6,6 +6,6 @@ A list of tutorials/notes written as a part of the project. This is basically to
 3. [Graph Convolution](https://github.com/siddhantjain/16-622-Wiki/wiki/Graph-Convolutions)
 
 ## Techniques
-1. [Curvature estimation for point clouds] (https://github.com/siddhantjain/16-622-Wiki/wiki/Curvature-estimation-of-surfaces-in-Point-Clouds)
+1. [Curvature estimation for point clouds](https://github.com/siddhantjain/16-622-Wiki/wiki/Curvature-estimation-of-surfaces-in-Point-Clouds)
 ### Geometric Segmentation
 1. [Region Growing Segmentation](https://github.com/siddhantjain/16-622-Wiki/wiki/Region-Growing-Segmentation)
