@@ -10,3 +10,4 @@ A list of tutorials/notes written as a part of the project. This is basically to
 ### Geometric Segmentation
 1. [Region Growing Segmentation](https://github.com/siddhantjain/16-622-Wiki/wiki/Region-Growing-Segmentation)
 2. [Min Cut Segmentation](https://github.com/siddhantjain/16-622-Wiki/wiki/Min-Cut-based-segmentation)
+3. [Conditional Euclidean Clustering](https://github.com/siddhantjain/16-622-Wiki/wiki/(Conditional)-Euclidean-Clustering)
