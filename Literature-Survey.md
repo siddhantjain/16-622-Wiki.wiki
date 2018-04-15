@@ -11,6 +11,9 @@ This page archives all the papers we have read so far. To add a new entry, write
 
 ### Point Cloud Classification
 
+### Point Cloud Annotation
+[Cheaper by the dozen](https://github.com/siddhantjain/16-622-Wiki/wiki/Cheaper-by-the-Dozen:-Group-Annotation-of-3D-Data)
+
 ### Datasets
 A compilation of various datasets which we have found so far
 
