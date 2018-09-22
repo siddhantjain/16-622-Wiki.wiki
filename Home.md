@@ -16,7 +16,7 @@ People Involved
 | Prof. David Held      |
 
 
-## [Literature survey](https://github.com/siddhantjain/16-622-Wiki/wiki/Literature-Survey)
+## [Literature survey (and datasets)](https://github.com/siddhantjain/16-622-Wiki/wiki/Literature-Survey)
 A collection of important papers and notes on those papers that we read during the course of the project.
 
 ## [Tutorials](https://github.com/siddhantjain/16-622-Wiki/wiki/Tutorials)
@@ -30,7 +30,4 @@ A list of tutorials written to understand/teach various concepts, tools, mathema
 
 ## software
 https://github.com/siddhantjain/PointCloudAnnotationTool
-
-## Datasets
- A good repository of point cloud datasets: http://www.michaelfirman.co.uk/RGBDdatasets/
 
