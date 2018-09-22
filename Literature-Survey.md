@@ -22,3 +22,4 @@ A compilation of various datasets which we have found so far
 3. https://niessner.github.io/Matterport/
 4. http://buildingparser.stanford.edu/dataset.html
 5. http://www.pointclouds.org/news/2013/01/07/point-cloud-data-sets/
+6. http://www.michaelfirman.co.uk/RGBDdatasets/
